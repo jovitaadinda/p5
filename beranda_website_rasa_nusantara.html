@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-tint":"#a43c1b","secondary":"#8f4e00","surface-container-highest":"#eae1de","on-surface":"#1f1b1a","primary-fixed":"#ffdbd1","on-background":"#1f1b1a","background":"#fff8f6","secondary-fixed-dim":"#ffb77a","tertiary":"#1e6133","surface-container":"#f5ecea","inverse-primary":"#ffb59f","on-primary-fixed":"#3a0a00","surface-variant":"#eae1de","surface-container-lowest":"#ffffff","on-secondary-container":"#6d3a00","on-error":"#ffffff","inverse-on-surface":"#f8efed","on-tertiary-container":"#c2ffc9","secondary-container":"#fea047","on-tertiary-fixed-variant":"#0a5226","secondary-fixed":"#ffdcc2","on-secondary":"#ffffff","primary-container":"#b84a28","error-container":"#ffdad6","tertiary-fixed-dim":"#92d69d","error":"#ba1a1a","on-primary":"#ffffff","on-secondary-fixed":"#2e1500","on-surface-variant":"#57423c","surface-container-low":"#fbf2ef","primary-fixed-dim":"#ffb59f","on-primary-fixed-variant":"#842504","primary":"#973312","outline":"#8b716a","surface":"#fff8f6","on-tertiary-fixed":"#00210b","tertiary-container":"#397a4a","on-error-container":"#93000a","tertiary-fixed":"#adf3b8","outline-variant":"#dec0b8","surface-bright":"#fff8f6","surface-container-high":"#efe6e4","inverse-surface":"#342f2e","surface-dim":"#e1d8d6","on-tertiary":"#ffffff","on-primary-container":"#ffece7","on-secondary-fixed-variant":"#6d3a00"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","space-lg":"1.5rem","gutter":"1.5rem","margin-sm":"1rem","gutter-lg":"2rem","gutter-sm":"1rem","space-xl":"2.5rem","margin-lg":"3rem","space-sm":"0.5rem","space-md":"1rem","space-xs":"0.25rem"},"fontFamily":{"headline-lg-mobile":["Noto Serif"],"title-md":["Plus Jakarta Sans"],"display":["Noto Serif"],"label-md":["Plus Jakarta Sans"],"display-mobile":["Noto Serif"],"body-sm":["Plus Jakarta Sans"],"title-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg":["Noto Serif"],"headline-sm":["Noto Serif"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-md":["Noto Serif"]},"fontSize":{"headline-lg-mobile":["30px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"title-md":["16px",{"lineHeight":"22px","letterSpacing":"0.005em","fontWeight":"600"}],"display":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.06em","fontWeight":"600"}],"display-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"title-lg":["18px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"700"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-sm":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.04em","fontWeight":"600"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script><link rel="stylesheet" href="beranda_website_rasa_nusantara.css">
+</head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(35,31,30,0.05)]"><div class="h-20 max-w-7xl mx-auto px-margin md:px-margin-lg flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="beranda" href="#"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[24px]">restaurant_menu</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary leading-none tracking-tight">Rasa Nusantara</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-0.5">Artisanal Dining</span></div></a></div><nav class="hidden xl:flex items-center gap-gutter" data-active-classes="text-primary font-bold after:w-full"><a aria-current="page" class="relative py-space-xs transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:h-0.5 after:bg-primary after:transition-all text-primary font-bold after:w-full" data-path="beranda" href="#">Beranda</a><a class="relative py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all" data-path="menu-katalog" href="#">Menu &amp; Katalog</a><a class="relative py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all" data-path="reservasi-saung-meja" href="#">Reservasi Saung &amp; Meja</a><a class="relative py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all" data-path="kisah-kami" href="#">Kisah Kami</a><a class="relative py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all" data-path="kontak-lokasi" href="#">Kontak &amp; Lokasi</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm rounded-xl font-label-md text-label-md bg-surface-container-high text-on-surface hover:bg-surface-container-highest hover:text-on-surface transition-colors shadow-sm" data-path="pesan-antar" href="#">Pesan Antar</a><a class="inline-flex items-center justify-center px-space-md py-space-sm rounded-xl font-label-md text-label-md bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container transition-all shadow-sm" data-path="reservasi-saung-meja" href="#">Reservasi Meja</a><div class="flex items-center gap-space-xs pl-space-xs"><a aria-label="Keranjang Pesanan" class="w-10 h-10 rounded-xl flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors relative" data-path="keranjang-pesanan" href="#"><span class="material-symbols-outlined text-[22px]">local_mall</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-secondary-container"></span></a><a aria-label="Profil Pelanggan" class="w-10 h-10 rounded-xl flex items-center justify-center hover:bg-surface-container-high transition-colors" data-path="profil-pelanggan" href="#"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></a></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- HERO SECTION -->
+<section class="relative w-full -mt-20 overflow-hidden bg-on-surface text-surface">
+<!-- Ambient Background with Warm Scrim -->
+<div class="absolute inset-0 bg-cover bg-center mix-blend-luminosity opacity-40 scale-105 transition-transform duration-1000" data-alt="Fine dining Indonesian banquet featuring rich dark rendang in an artisanal clay wok, bubbling aromatic broth, steaming nasi liwet, set within an elegant warm teakwood Joglo pavilion surrounded by soft golden candlelight and lush tropical flora, cinematic luxury culinary photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDUq9Oy5RvGWGfen4cbKOa_Y7ieu7OxUlAMpVayaQ4pT0-YoGfD8Yo3Jqdr5ITZyHug9cG8eyEeF3sPFNkvuyQV_mGkrYUALVQWdak8DJ5lLmNax36HcRLZn5J6Oy_GCPO_Xd_SMXtElHSwnEuQ7fDGTxaq8QnTn2CuRCyIhS_iGUqSXz32bqRQENrdrEws2ekQL0v8o6WefgHhjoDOF7OtrrMZj_ctyo9Y-I6JWWg')">
+</div>
+<!-- Deep Warm Gradient Overlays for Editorial Depth -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface via-on-surface/75 to-on-surface/60"></div>
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-primary/20 blur-3xl pointer-events-none"></div>
+<div class="absolute left-1/4 -bottom-20 w-80 h-80 rounded-full bg-secondary-container/15 blur-3xl pointer-events-none"></div>
+<div class="relative max-w-7xl mx-auto px-margin md:px-margin-lg pt-36 pb-space-xl flex flex-col justify-between min-h-[901px]">
+<!-- Top Accents & Trust Seals -->
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="inline-flex items-center gap-space-sm px-space-md py-1.5 rounded-full bg-surface/10 backdrop-blur-md text-surface-container-high font-label-sm text-label-sm tracking-wider uppercase">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">workspace_premium</span>
+          Pemenang Best Heritage Dining 2023 • Jakarta Culinary Guild
+        </div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs text-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+            100% Halal MUI • No MSG Sintetis
+          </div>
+<span class="text-outline-variant/40">|</span>
+<span class="text-surface-container font-label-sm text-label-sm uppercase tracking-widest">Sabang — Merauke</span>
+</div>
+</div>
+<!-- Main Headline Content -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end mt-space-xl mb-space-lg">
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm text-secondary-fixed font-label-md text-label-md tracking-widest uppercase">
+<span class="w-8 h-[2px] bg-secondary-fixed"></span>
+            Mahakarya Gastronomi Kepulauan
+          </div>
+<h1 class="font-display text-display text-surface tracking-tight leading-[1.08] max-w-4xl">
+            Menghidangkan Warisan <span class="italic font-normal text-secondary-fixed font-headline-lg">Rempah Pusaka</span> Nusantara.
+          </h1>
+<p class="font-body-lg text-body-lg text-surface-container-high/90 max-w-2xl font-normal leading-relaxed pt-space-xs">
+            Merayakan kemuliaan bumbu ulek tanah air yang direka ulang secara anggun. Menyajikan kekayaan 12 kepulauan melalui teknik sangrai sabar, tungku arang kayu jati, dan tata saji penuh takzim.
+          </p>
+<!-- Dual CTA Buttons -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-md">
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-xl font-label-lg text-label-lg bg-primary text-on-primary hover:bg-primary-container shadow-lg shadow-primary/20 transition-all hover:-translate-y-0.5" data-path="menu-katalog" href="#">
+<span>Eksplorasi Menu Pusaka</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-xl font-label-lg text-label-lg bg-surface/10 hover:bg-surface/20 text-surface backdrop-blur-md transition-all" data-path="reservasi-saung-meja" href="#">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">event_seat</span>
+<span>Reservasi Meja &amp; Saung</span>
+</a>
+</div>
+</div>
+<!-- Floating Quick Facts Card -->
+<div class="lg:col-span-4 flex flex-col gap-space-sm p-space-lg rounded-2xl bg-surface-container-lowest/10 backdrop-blur-xl shadow-2xl">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">Ritual Masak Hari Ini</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm">Tungku Aktif</span>
+</div>
+<div class="flex items-baseline gap-space-sm pt-space-xs">
+<span class="font-display text-headline-lg text-surface font-semibold">14<span class="text-secondary-fixed text-headline-sm">Jam</span></span>
+<span class="font-body-sm text-body-sm text-surface-container-highest">Waktu sangrai santan &amp; 24 jenis rempah rendang kuali tembaga.</span>
+</div>
+<div class="w-full bg-surface-container/20 h-1.5 rounded-full overflow-hidden mt-space-xs">
+<div class="bg-secondary-container h-full w-[82%] rounded-full"></div>
+</div>
+<div class="flex justify-between items-center text-surface-container-high font-label-sm text-label-sm pt-1">
+<span>Kematangan Karamelisasi</span>
+<span class="font-semibold text-secondary-fixed">82% Matang Sempurna</span>
+</div>
+</div>
+</div>
+<!-- Bottom Grid Ribbon -->
+<div class="pt-space-md grid grid-cols-2 md:grid-cols-4 gap-gutter text-surface-container-highest font-body-sm text-body-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[24px]">outdoor_grill</span>
+<span>Bara Arang Batok Kelapa</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[24px]">soup_kitchen</span>
+<span>Kuali Tanah Liat Kasongan</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[24px]">spa</span>
+<span>Beras Organik Mentik Wangi</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[24px]">local_florist</span>
+<span>Air Daun Suji &amp; Pandan Alami</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 3 PILAR FILOSOFI CITA RASA -->
+<section class="w-full py-space-xl bg-surface-container-low relative">
+<div class="max-w-7xl mx-auto px-margin md:px-margin-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary tracking-widest uppercase font-semibold">Tiga Sumpah Dapur Kami</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Filosofi Kemurnian Rasa Nusantara</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Kami menolak jalan pintas modernitas. Setiap aroma yang bangkit di atas meja Anda lahir dari kepatuhan mutlak pada tata cara purba.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+<!-- Pilar 1 -->
+<div class="group relative flex flex-col p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="w-14 h-14 rounded-xl bg-primary-fixed flex items-center justify-center text-primary mb-space-md group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[30px]">grain</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase mb-1">Tradisi Ulek Tangan</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Ulekan Batu Andesit Alami</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+            Minyak asiri dan aroma atsiri rempah hanya merekah sempurna saat ditumbuk perlahan di atas batu andesit pori Gunung Merapi, tanpa gesekan panas blender listrik yang merusak sari pati.
+          </p>
+<div class="mt-auto pt-space-sm flex items-center gap-space-xs text-primary font-label-md text-label-md font-semibold">
+<span>Menjaga tekstur serat asli</span>
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+</div>
+</div>
+<!-- Pilar 2 -->
+<div class="group relative flex flex-col p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="w-14 h-14 rounded-xl bg-tertiary-fixed flex items-center justify-center text-tertiary mb-space-md group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[30px]">eco</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary tracking-widest uppercase mb-1">Kemurnian 100% Alam</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Tanpa MSG Sintetis &amp; Pengawet</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+            Rasa umami mendalam kami ciptakan dari reduksi kaldu sumsum sapi segar 18 jam, sangrai jamur tiram lokal, kluwek fermentasi alami, dan kecap manis nira aren murni tanpa zat kimia buatan.
+          </p>
+<div class="mt-auto pt-space-sm flex items-center gap-space-xs text-tertiary font-label-md text-label-md font-semibold">
+<span>Aman untuk seluruh generasi</span>
+<span class="material-symbols-outlined text-[16px]">verified</span>
+</div>
+</div>
+<!-- Pilar 3 -->
+<div class="group relative flex flex-col p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="w-14 h-14 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary mb-space-md group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[30px]">hourglass_bottom</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase mb-1">Slow Simmering Art</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Sangrai Pelan Sabar 12–14 Jam</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-md">
+            Waktu adalah bumbu rahasia paling sakral. Mengaduk kuali tanah liat dengan api arang stabil hingga bumbu mengering dan meresap ke serat daging terdalam hingga lumer pada gigitan pertama.
+          </p>
+<div class="mt-auto pt-space-sm flex items-center gap-space-xs text-secondary font-label-md text-label-md font-semibold">
+<span>Ketelitian juru sangrai kawakan</span>
+<span class="material-symbols-outlined text-[16px]">local_fire_department</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- MENU PRIMADONA PILIHAN NUSANTARA -->
+<section class="w-full py-space-xl bg-surface relative">
+<div class="max-w-7xl mx-auto px-margin md:px-margin-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">military_tech</span>
+<span class="font-label-md text-label-md text-primary uppercase tracking-widest font-semibold">Koleksi Adirasa Terkurasi</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Menu Primadona Pilihan Nusantara</h2>
+</div>
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-primary hover:text-primary-container font-semibold transition-colors" data-path="menu-katalog" href="#">
+<span>Lihat Seluruh 48 Menu Istimewa</span>
+<span class="material-symbols-outlined text-[18px]">trending_flat</span>
+</a>
+</div>
+<!-- 4 Columns Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Item 1: Rendang Daging Toko Tua -->
+<div class="flex flex-col rounded-2xl bg-surface-container-lowest overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+<div class="relative h-60 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up artisanal Indonesian slow-cooked Minangkabau dark rendang beef cubes glistening with rich caramelized spices, garnished with crispy coconut flakes, sliced red chilies and fresh pandan leaves on a handcrafted rustic plate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIITgH8kDIBG7xCmcDqeWVUdKtcduxvOfT6-OS4m8aZK79inwzArGUG494HUMTGHDgyJISS9Vogz2PvZ3ri8nz6YXRdN_xHp-DB18PTP5bLphWzzSlBJCvSDaV4nHqA8Bfl0YexXLdZQu1Da8IhfOWnbAjTEkGfHQOXcb4NA_TzXD7mqYm3QE_ZGqAkL0rtJMd6Koj_i-TroBftVwMT7FHcWmaEpfrAmbaZzNVILQ"/>
+<span class="absolute top-3 left-3 px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-label-sm text-label-sm font-bold shadow-sm">
+              Ikon Pusaka
+            </span>
+<span class="absolute bottom-3 right-3 px-space-sm py-0.5 rounded-md bg-on-surface/80 backdrop-blur-sm text-surface font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary-container">whatshot</span> Pedas Sedang
+            </span>
+</div>
+<div class="p-space-md flex flex-col flex-1">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Bukittinggi, Sumatra Barat</span>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">Rendang Daging Toko Tua 12 Jam</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1 mb-space-md">
+              Daging sapi gandik pilihan, kelapa parut sangrai tangan, lengkuas merah, dan dedaunan aromatik kuali tanah.
+            </p>
+<div class="mt-auto pt-space-xs flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Porsi Jamuan</span>
+<span class="font-title-md text-title-md text-on-surface font-bold">Rp 128.000</span>
+</div>
+<button aria-label="Pesan Rendang Daging Toko Tua" class="w-10 h-10 rounded-xl bg-primary text-on-primary hover:bg-primary-container flex items-center justify-center transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2: Rawon Sengkel Nguling -->
+<div class="flex flex-col rounded-2xl bg-surface-container-lowest overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+<div class="relative h-60 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Deep black Indonesian beef soup Rawon Nguling East Java served in a ceramic bowl with tender braised beef shank, short bean sprouts, salted duck egg slice, and fresh homemade sambal terasi on the side." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvSDDFEmo0RHuE5ncsp8AI2ZapnL5cdJsCTVqYd87X3EH1YHpFa4Fd8F6MxVwbwtLYwZOyxo938EtyioFshjRRiJ9dxBnU1exoiSe40Q0a7hWPK9QLuCk8EpEBtaOzPKdpLeeFBdRxZWwkc-XHZPostkPKqUMbBU4AQvWvqa3WahkAHA5gjtvR1s_M_kxJTRDbA1f6ybz-rSOKWM5jj5jbXrAcKTacHebu2MD19Y8"/>
+<span class="absolute top-3 left-3 px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-tertiary font-label-sm text-label-sm font-bold shadow-sm">
+              Kluwek 2 Tahun
+            </span>
+</div>
+<div class="p-space-md flex flex-col flex-1">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Pasuruan, Jawa Timur</span>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">Rawon Sengkel Nguling</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1 mb-space-md">
+              Kuah hitam pekat kluwek terfermentasi sempurna, sengkel lembut kaya kolagen, taoge pendek, dan telur asin Brebes.
+            </p>
+<div class="mt-auto pt-space-xs flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Porsi Jamuan</span>
+<span class="font-title-md text-title-md text-on-surface font-bold">Rp 98.000</span>
+</div>
+<button aria-label="Pesan Rawon Sengkel" class="w-10 h-10 rounded-xl bg-primary text-on-primary hover:bg-primary-container flex items-center justify-center transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 3: Bebek Betutu Gilimanuk -->
+<div class="flex flex-col rounded-2xl bg-surface-container-lowest overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+<div class="relative h-60 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Balinese Bebek Betutu roasted duck infused with bumbu rajeng yellow spice paste wrapped in smoked banana leaves, garnished with kaffir lime leaves, fried peanuts, and vibrant sambal matah." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1vAXCSRGcjRfJ5LxIVihi2Lkfc5CEsSev3C5Z9covSo3KJ9y261jU_AY435vJe5Vhp3GSyymiX-yAkJipeQrsAqp40-sS495B6sga7nPMaNKiMlwEE1uREj6_vUcKQc2uf3uIUXNChCK0z1iFwBOvUlMyLimRemZ_4IAvkuTHqRpm9LIX0pxGAxO5PdC8K1qiPdF7IIMrTNuuVWurIB-NCt2hBjDYurQ6mRqjGCc"/>
+<span class="absolute top-3 left-3 px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-secondary font-label-sm text-label-sm font-bold shadow-sm">
+              Bumbu Base Genep
+            </span>
+</div>
+<div class="p-space-md flex flex-col flex-1">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Jembrana, Bali</span>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">Bebek Betutu Gilimanuk</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1 mb-space-md">
+              Bebek utuh dipanggang dalam bungkus pelepah pinang, dibaluri 15 rempah base genep dan serai wangi Pulau Dewata.
+            </p>
+<div class="mt-auto pt-space-xs flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Setengah Ekor</span>
+<span class="font-title-md text-title-md text-on-surface font-bold">Rp 145.000</span>
+</div>
+<button aria-label="Pesan Bebek Betutu" class="w-10 h-10 rounded-xl bg-primary text-on-primary hover:bg-primary-container flex items-center justify-center transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 4: Ayam Tangkap Banda Aceh -->
+<div class="flex flex-col rounded-2xl bg-surface-container-lowest overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+<div class="relative h-60 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Authentic Acehnese fried chicken Ayam Tangkap buried under mountains of crispy deep-fried curry leaves, pandan leaves, green chilies, served on an antique bronze platter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqV66AVn_VsJX2tS_KFk2fp6gVLXotdKenAgLVgkPxrA9kPmZXAKnQH619ltZmt1IwUA35uyFgLZVDYyzD04-auTFu0xsHWmS3P8Vs8A_H2wuRixvkMM7vioSSLcxZvhEJkEtaktnxjlI8OnOIkwwkt5QY1UhyZjacSBxxtUp8ThtaCYJ6AM2hI_9_gpjtUAHqhycJxVQQI7Nw7r92e2E-pLVTX17Ou-wLQULsrmo"/>
+<span class="absolute top-3 left-3 px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-tertiary font-label-sm text-label-sm font-bold shadow-sm">
+              Rembun Daun Temurui
+            </span>
+</div>
+<div class="p-space-md flex flex-col flex-1">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Banda Aceh, Aceh</span>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">Ayam Tangkap Banda Aceh</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1 mb-space-md">
+              Ayam kampung gurih renyah tersembunyi di balik gunungan daun temurui (kari) dan pandan garing wangi rempah.
+            </p>
+<div class="mt-auto pt-space-xs flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">1 Ekor Pilihan</span>
+<span class="font-title-md text-title-md text-on-surface font-bold">Rp 115.000</span>
+</div>
+<button aria-label="Pesan Ayam Tangkap" class="w-10 h-10 rounded-xl bg-primary text-on-primary hover:bg-primary-container flex items-center justify-center transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SUASANA TEMPAT BERSANTAP INTERAKTIF (SHOWCASE SAUNG & JOGLO) -->
+<section class="w-full py-space-xl bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-margin md:px-margin-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase font-semibold">Arsitektur Tata Ruang Tradisi</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Suasana Bersantap Penuh Takzim</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Ruang makan bukan sekadar perhentian lapar, melainkan panggung harmoni antara semilir angin, gemercik air mancur teratai, dan keagungan ukiran kayu jati kuno.
+        </p>
+</div>
+<!-- Bento-style interactive spaces grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+<!-- Main Feature: Pendopo Joglo Keraton VIP -->
+<div class="lg:col-span-7 flex flex-col justify-between rounded-3xl overflow-hidden relative min-h-[460px] p-space-lg text-surface shadow-md group">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="Interior of a grandeur Javanese Joglo dining pavilion with massive carved teak wood columns tumpang sari ceiling, long banquet table set with brass tableware and soft warm lantern lights." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBXrPGJvWeIGCpipgzL3ODmWTKLFS11ycTPgp_Zy2NX3SbHWkfPfZ7HmQp5geSDUvISngSUf60XGE9cCwf4u6z346jbcEUb0Rfwolkm5PgWPrjculpCogq39HMMp_H7e-74o1t-QhgwuOAgoQqtaXz5WEE3WcGdp_0paHhIcEKz5d9H9ZfpEmKD6HdneYDKLs0eIymySotxG6W8D-TuhBgLCFHkiLWYxozKWKoKLzs')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface via-on-surface/50 to-transparent"></div>
+<div class="relative flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-surface-container-lowest/20 backdrop-blur-md text-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">groups</span>
+              Kapasitas Hingga 30 Orang
+            </span>
+<span class="px-space-sm py-1 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-semibold">
+              Eksklusif Keraton
+            </span>
+</div>
+<div class="relative flex flex-col gap-space-xs mt-auto pt-space-xl">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Ruang Perjamuan Agung</span>
+<h3 class="font-headline-md text-headline-md text-surface">Pendopo Joglo Keraton VIP</h3>
+<p class="font-body-md text-body-md text-surface-container-high max-w-xl">
+              Dilengkapi soko guru kayu jati berusia lebih dari seabad, pendingin hawa sunyi, tata suara akustik gamelan laras slendro, dan pelayan pribadi khusus untuk perhelatan istimewa keluarga atau korporat.
+            </p>
+<div class="pt-space-sm flex items-center gap-space-md">
+<a class="inline-flex items-center gap-space-xs px-space-md py-2 rounded-xl bg-surface text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors" data-path="reservasi-saung-meja" href="#">
+<span>Pesan Pendopo VIP</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+<span class="font-body-sm text-body-sm text-surface-container-highest">Dilengkapi fasilitas presentasi &amp; toilet privat</span>
+</div>
+</div>
+</div>
+<!-- Right Stacked Column -->
+<div class="lg:col-span-5 flex flex-col gap-gutter">
+<!-- Sub-space 1: Saung Bambu Parahyangan -->
+<div class="flex-1 rounded-3xl overflow-hidden relative min-h-[220px] p-space-md text-surface shadow-sm group">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="Intimate Sundanese bamboo gazebo saung elevated above fresh greenery and running water streams, with comfortable woven floor seating pandan mats and teak low dining tables." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6tW5gK95IGF4rhSRZJrLJu0BqGxVCCC9Kw7NJR4KXt5hM1BkWXSVyeR6UBMm4DC9ovT3p-fXuFguAGHH_2o6NalyLDv6YoadlpwQ4UxgzWeBcQvg_N1-N0sXbZoZS6CI78QAtHb4-8y4_OCeUIExREpgExR6a3JLYUpxBgeyYUlDUo2VaH5ujtkCRWIOjDEviO3hGzX3UjF7W2nBnni_ekISv3PKfxPaQ9f2ZLXc')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/40 to-transparent"></div>
+<div class="relative flex justify-between items-start">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-lowest/20 backdrop-blur-md text-surface font-label-sm text-label-sm">
+                4 – 8 Orang
+              </span>
+</div>
+<div class="relative mt-auto pt-space-lg flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Lesehan Tradisional</span>
+<h4 class="font-title-lg text-title-lg text-surface">Saung Bambu Parahyangan</h4>
+<p class="font-body-sm text-body-sm text-surface-container-high line-clamp-2">
+                Sentuhan alami bilah bambu hitam dengan semilir angin kebun rempah, sempurna untuk santap santai lesehan beralas tikar pandan anyaman tangan.
+              </p>
+</div>
+</div>
+<!-- Sub-space 2: Courtyard Kolam Teratai -->
+<div class="flex-1 rounded-3xl overflow-hidden relative min-h-[220px] p-space-md text-surface shadow-sm group">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="Open-air romantic dining courtyard surrounded by blooming pink water lilies lotus pond, stone carved fountain, and string fairy lights at dusk." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDXA2KqgfsTogaXpw3V0oeACBlNS7TmvJBuNG-uMgY8xCt6Bnx1Hd9GT_wFgA2Jvj5i4aFPeU64tFqDwSCyN7a61Hpg1GKtGnsdT8d5iRiyME88ed-Ia8f-GgXYPcQFlRfWobf6EUSQKRM7FSnqPh3LhDoQbl3d36h2gYdM0fvt0WkKB67Idy4GRKzd8wGbVJ7sVxG786hHp7qz3kxmX27JtSR5QRKHeEVq56rb-Q')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/40 to-transparent"></div>
+<div class="relative flex justify-between items-start">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-lowest/20 backdrop-blur-md text-surface font-label-sm text-label-sm">
+                Al Fresco • Meja Pasangan / Keluarga
+              </span>
+</div>
+<div class="relative mt-auto pt-space-lg flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Terbuka Berbintang</span>
+<h4 class="font-title-lg text-title-lg text-surface">Courtyard Kolam Teratai</h4>
+<p class="font-body-sm text-body-sm text-surface-container-high line-clamp-2">
+                Bersantap di bawah temaram lentera terapung kolam teratai kembang merah muda dengan hembusan udara malam yang syahdu.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TEASER 5 SAHABAT PENDIRI (KISAH KAMI) -->
+<section class="w-full py-space-xl bg-surface relative">
+<div class="max-w-7xl mx-auto px-margin md:px-margin-lg">
+<div class="rounded-3xl bg-surface-container p-space-lg md:p-space-xl relative overflow-hidden shadow-sm">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+<!-- Text Narrative -->
+<div class="lg:col-span-6 flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-space-xs font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold">
+<span class="w-6 h-[2px] bg-primary"></span>
+              Jejak Langkah Kami
+            </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight">
+              Dipelopori oleh 5 Sahabat Penjaga Rasa Tradisi Nusantara
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Berawal dari ekspedisi mencicipi resep di pelosok 38 provinsi selama 7 tahun, lima sekawan yang terdiri dari juru sangrai, pengarsip kuliner, petani rempah organik, arsitek vernakular, dan juru masak kepulauan bersatu untuk satu misi: memastikan keaslian rempah leluhur tidak punah tergerus zaman serba instan.
+            </p>
+<div class="grid grid-cols-3 gap-space-md py-space-xs">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-bold">120+</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Resep Kuno Terdokumentasi</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-bold">42</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Petani Rempah Binaan</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-bold">3</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Generasi Pengampu Rasa</span>
+</div>
+</div>
+<div class="pt-space-xs">
+<a class="inline-flex items-center gap-space-sm px-space-lg py-space-sm rounded-xl font-label-md text-label-md bg-on-surface text-surface hover:bg-surface-tint hover:text-surface transition-all" data-path="kisah-kami" href="#">
+<span>Baca Lembaran Kisah Selengkapnya</span>
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+</a>
+</div>
+</div>
+<!-- Visual Portrait Mosaic -->
+<div class="lg:col-span-6 grid grid-cols-2 gap-space-md relative">
+<div class="flex flex-col gap-space-md">
+<div class="rounded-2xl overflow-hidden shadow-sm h-52 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Portrait of an experienced Indonesian Master Chef inspecting whole star anise and cinnamon sticks in a rustic spice pantry, warm natural window lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGsCC-6P5w2R_JA_A8s-EWtMReH4N2hqazJj1Xetor5VLiXr88PZOvI0ivUbKGovnvNyathoIIT7kyEWdKaVGd1vjMWNXNjtqcKzsEpP1X5zVqFA0QINSI_JOtQTNxFBr2NYGKHRPB9wcYGVbLFsptEIur0fjpP8pa0fVQvee7aJfSitAYkOJW9FnyULPHgyQdifbRResooDGCBszj1NB6ce3PhS4N6HFuIjVeGD0"/>
+</div>
+<div class="rounded-2xl overflow-hidden shadow-sm h-40 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Hands of Indonesian artisan grinding vibrant red chili paste on an ancient volcanic andesite stone mortar cobek with traditional pestle ulekan." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVP1d08Ylkc1yLFE8FFeWK8qfv2ad43lJI2YWQA_2iC0uq46xRUD30n0ZXhyMQGK9cIgflrQEKFMnHJCIhzX41ZR8S8mStxy7eQrL4teHIA6LrdaZTThIKgmquQ-QUDpIIyX1H5d217khmHPp2aKjgUZS8S9oYylXn5n3sLl-oh8WNMkhuPBgsunmLm1Bx8_u0jB9GNP9Tgt7zqmfn7vYQtMpHOuMfx4LwB7n-NIM"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-md pt-space-lg">
+<div class="rounded-2xl overflow-hidden shadow-sm h-40 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Five Indonesian founders in contemporary batik aprons smiling together inside the warm teakwood dining hall of Rasa Nusantara restaurant." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDc2gHs4fgb9cRZ0udhXuxvOXJoIJGugzf9J3E0MPgPx1Kkgpf767WKMPr1igrehSf2eCN00tcbR3LTVpZEXz7nP4eqBXjEo5FXo_zpuNuHyasA0qVCNds0Qvlq35TAmeuqXIbREyJS0-F-uBE4UdywcEtEBC6PZPq1UtcfnRaXTjCnFdvMTtn23FFoywBnpvoixzPlvhUPjj4xcku2QaswcLBwheN7lds_FDj8heA"/>
+</div>
+<div class="rounded-2xl overflow-hidden shadow-sm h-52 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="A vintage brass tea kettle steaming atop glowing charcoal briquettes with ginger and lemongrass aromatics in a cozy traditional kitchen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUEEmA-w_v_rNSEfLw0iJQEo2WYxyytlij0gMLbY4IRadUcSVo2Cb99c5_KN-K-wPKZBN0uXKsUsqGSTLlZohHhtCXne7J76CzbHqehnexWOsmzgBye7bCG71jxgYHHYySFJGFYWbd--XEsKmvzwvphIy7eD02DOBge9gT4cVRvjG3uYAdPEd2mK-r1TR9FDe_tYr4Ip_Ltb6AFVPKaum7kBE3Kc59bYMZzbA1Bqo"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TESTIMONI & ULASAN KRITIKUS -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-margin md:px-margin-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary font-semibold">
+<span class="material-symbols-outlined text-[20px]">hotel_class</span>
+<span class="font-label-md text-label-md uppercase tracking-widest">Suara Penikmat Rasa</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Pujian Bagi Sang Juru Masak</h2>
+</div>
+<!-- Score Pill -->
+<div class="flex items-center gap-space-sm p-space-sm px-space-md rounded-2xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface ml-1">4.9</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/5.0</span>
+</div>
+<span class="text-outline-variant/40">|</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Berdasarkan 1.280+ Ulasan Terverifikasi</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+<!-- Review 1 -->
+<div class="flex flex-col justify-between p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-0.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              “Rendang Toko Tua 12 Jam mereka adalah mahakarya tanpa cela. Karamelisasi santannya mengeluarkan cita rasa kelapa manis gurih yang menyerap hingga ke tiap serat terdalam. Mengingatkan saya pada masakan nenek di Payakumbuh.”
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-md mt-space-md border-t border-surface-container">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-title-md font-bold">
+              AW
+            </div>
+<div class="flex flex-col">
+<span class="font-title-md text-on-surface text-sm font-bold">Airlangga Wicaksono</span>
+<span class="font-label-sm text-label-sm text-outline">Kritikus Makanan • Culinary Voyage</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="flex flex-col justify-between p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-0.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              “Mengadakan jamuan jamuan pensiun ayah di Pendopo Joglo Keraton VIP adalah keputusan terbaik. Suasananya begitu khidmat, sajian bancakan tampahnya megah, dan seluruh tamu kagum dengan kehangatan pelayanannya.”
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-md mt-space-md border-t border-surface-container">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed font-title-md font-bold">
+              DK
+            </div>
+<div class="flex flex-col">
+<span class="font-title-md text-on-surface text-sm font-bold">Dian Kartikaputri</span>
+<span class="font-label-sm text-label-sm text-outline">Reservasi Keluarga • Jakarta Selatan</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="flex flex-col justify-between p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center gap-0.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+            “Rawon Sengkel Nguling mereka membuktikan bahwa kuliner tradisional bisa disajikan dengan kelas dunia tanpa merusak resep pakem. Kuah kluweknya legit dan aromatik. Wajib pesan sambal ulek terasinya!”
+          </p>
+<div class="flex items-center gap-space-sm pt-space-md mt-space-md border-t border-surface-container">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-title-md font-bold">
+              PS
+            </div>
+<div class="flex flex-col">
+<span class="font-title-md text-on-surface text-sm font-bold">Prof. Dr. Suryo Baskoro</span>
+<span class="font-label-sm text-label-sm text-outline">Pemerhati Budaya • Yogyakarta</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BANNER PAKET BANCAKAN TAMPAH & RESERVASI CEPAT -->
+<section class="w-full py-space-xl bg-surface relative">
+<div class="max-w-7xl mx-auto px-margin md:px-margin-lg flex flex-col gap-space-xl">
+<!-- Banner Paket Bancakan Tampah Hajatan -->
+<div class="rounded-3xl overflow-hidden bg-primary text-on-primary relative shadow-xl">
+<div class="absolute inset-0 bg-cover bg-center mix-blend-overlay opacity-25" data-alt="Massive grand Indonesian Bancakan celebration feast served on a giant round woven bamboo tampah lined with fresh green banana leaves, surrounded by yellow tumpeng cone rice, satay lilit skewers, spiced boiled eggs, fried chicken, sambal and fresh raw vegetables." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCgEKb5CRd66p5RyEJSFnUUe2jk669_a7TbgIWbnQJq6xF7IPkkUZBAQZgLJ8_b96_JzEugEsMo7Fq1IJmy5km2l-DVPx3g0O_IJYrea1njpCw52UrJW0U5FNdNCf9wGaLgBZ5HFmeoaUFJwVx0Hd4VADcQDnIqZPeukGnhsdlr4Mfj1DmuHsgM1TPReem0PK384i4Ol6Wds-5YRyRhV0CIMIlFvueq4R23hsc-Hf0')">
+</div>
+<div class="relative p-space-lg md:p-space-xl flex flex-col lg:flex-row items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface/20 text-on-primary font-label-sm text-label-sm w-fit">
+<span class="material-symbols-outlined text-[16px]">celebration</span>
+              Hajatan, Arisan, &amp; Syukuran Kantor
+            </div>
+<h3 class="font-headline-lg text-headline-lg text-on-primary font-semibold">
+              Paket Jamuan Bancakan Tampah Raja
+            </h3>
+<p class="font-body-md text-body-md text-on-primary/90 leading-relaxed">
+              Rayakan kebersamaan dengan tradisi makan bersama di atas daun pisang utuh atau tampah anyaman bambu raksasa. Menghidangkan 9 lauk pusaka pilihan, nasi liwet kastrol wangi, aneka lalapan kebun, dan 3 jenis sambal ulek segar.
+            </p>
+<div class="flex items-center gap-space-md pt-space-xs text-on-primary/80 font-label-md text-label-md">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">check</span> Tersedia untuk 10 - 100 Orang</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">check</span> Termasuk Wadah Tampah Anyaman</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row lg:flex-col gap-space-sm w-full lg:w-auto shrink-0">
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-xl font-label-lg text-label-lg bg-surface text-on-surface hover:bg-surface-container-high transition-all shadow-md font-semibold text-center" data-path="menu-katalog" href="#">
+<span>Pilih Paket Bancakan</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-xl font-label-lg text-label-lg bg-on-primary/10 hover:bg-on-primary/20 text-on-primary border border-on-primary/20 transition-all text-center" data-path="kontak-lokasi" href="#">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Konsultasi Menu Khusus</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Quick Reservation Bar (Floating Style on Desktop) -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-lg shadow-xl -mt-4 relative">
+<div class="flex flex-col lg:flex-row items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold">Layanan Cepat Meja</span>
+<h4 class="font-title-lg text-title-lg text-on-surface">Reservasi Santap Langsung</h4>
+</div>
+<!-- Reservation Inputs Bar -->
+<form class="w-full lg:w-auto flex-1 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-space-sm">
+<!-- Lokasi Cabang -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-medium">Cabang Resto</label>
+<div class="relative">
+<select class="w-full px-space-sm py-2 rounded-xl bg-surface-container text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest appearance-none pr-8">
+<option>Senopati, Jaksel</option>
+<option>Menteng, Jakpus</option>
+<option>Ubud, Bali</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-outline absolute right-2.5 top-2.5 pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Tipe Ruang -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-medium">Pilihan Ruang</label>
+<div class="relative">
+<select class="w-full px-space-sm py-2 rounded-xl bg-surface-container text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest appearance-none pr-8">
+<option>Meja Utama (Indoor)</option>
+<option>Saung Parahyangan</option>
+<option>Pendopo Joglo VIP</option>
+<option>Courtyard Teratai</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-outline absolute right-2.5 top-2.5 pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Tanggal & Jam -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-medium">Tanggal Kunjungan</label>
+<div class="relative">
+<input class="w-full px-space-sm py-2 rounded-xl bg-surface-container text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest" type="date" value="2024-11-20"/>
+</div>
+</div>
+<!-- Jumlah Tamu -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-medium">Jumlah Tamu</label>
+<div class="relative">
+<select class="w-full px-space-sm py-2 rounded-xl bg-surface-container text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest appearance-none pr-8">
+<option>2 Orang (Intim)</option>
+<option>4 – 6 Orang (Keluarga)</option>
+<option>8 – 15 Orang (Rombongan)</option>
+<option>20+ Orang (Hajatan VIP)</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-outline absolute right-2.5 top-2.5 pointer-events-none">expand_more</span>
+</div>
+</div>
+</form>
+<!-- Submit Button -->
+<div class="w-full lg:w-auto shrink-0 pt-2 lg:pt-0">
+<a class="w-full lg:w-auto inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-xl font-label-md text-label-md bg-primary text-on-primary hover:bg-primary-container shadow-md transition-all" data-path="reservasi-saung-meja" href="#">
+<span class="material-symbols-outlined text-[18px]">table_restaurant</span>
+<span>Cek Ketersediaan Meja</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Simple Micro-interaction: Visual feedback on quick-order cart buttons
+  document.querySelectorAll('button[aria-label^="Pesan"]').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      const icon = this.querySelector('.material-symbols-outlined');
+      if (icon) {
+        const originalIcon = icon.textContent;
+        icon.textContent = 'check';
+        this.classList.add('bg-tertiary');
+        setTimeout(() => {
+          icon.textContent = originalIcon;
+          this.classList.remove('bg-tertiary');
+        }, 1200);
+      }
+    });
+  });
+</script></main><footer class="w-full bg-surface-container-low mt-space-xl pt-space-xl pb-space-lg text-on-surface"><div class="max-w-7xl mx-auto px-margin md:px-margin-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-lg pb-space-xl"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[20px]">restaurant_menu</span></div><span class="font-headline-sm text-headline-sm text-primary">Rasa Nusantara</span></div><p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Merayakan keanggunan cita rasa kepulauan melalui harmoni rempah pusaka, teknik sangrai turun-temurun, dan kehangatan tata saji warisan nusantara.</p><div class="flex items-center gap-space-sm pt-space-xs"><div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm"><span class="material-symbols-outlined text-[14px]">verified</span>Sertifikasi Halal 100% ID3111000189201</div></div><div class="flex items-center gap-space-md pt-space-sm text-on-surface-variant"><a class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center hover:bg-surface-container-high hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">share</span></a><a class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center hover:bg-surface-container-high hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">photo_camera</span></a><a class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center hover:bg-surface-container-high hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">play_circle</span></a></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface">Cabang Pusaka</h3><ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><li class="flex flex-col"><span class="font-title-md text-on-surface text-sm">Senopati</span><span>Jl. Senopati No. 42, Kebayoran Baru, Jakarta Selatan</span></li><li class="flex flex-col pt-space-xs"><span class="font-title-md text-on-surface text-sm">Menteng</span><span>Jl. Teuku Umar No. 18, Menteng, Jakarta Pusat</span></li><li class="flex flex-col pt-space-xs"><span class="font-title-md text-on-surface text-sm">Ubud</span><span>Jl. Raya Sanggingan, Kedewatan, Ubud, Bali</span></li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface">Jam Layanan &amp; Jamuan</h3><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><div class="flex justify-between py-1"><span class="font-label-md text-label-md text-on-surface">Senin - Kamis</span><span>11:00 - 22:00 WIB</span></div><div class="flex justify-between py-1"><span class="font-label-md text-label-md text-on-surface">Jumat - Minggu</span><span>10:30 - 23:00 WIB</span></div><div class="flex justify-between py-1"><span class="font-label-md text-label-md text-on-surface">Layanan Saung Privat</span><span>Wajib Reservasi H-1</span></div></div><div class="pt-space-sm"><h4 class="font-title-md text-title-md text-on-surface mb-1">Resep Pusaka</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Menghidangkan kembali kekayaan rempah 12 kepulauan yang diracik secara teliti.</p></div></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface">Warta Rempah &amp; Jamuan</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Dapatkan undangan jamuan musiman, kisah juru masak, dan promo penikmat rempah terkurasi.</p><form class="flex flex-col gap-space-xs pt-space-xs"><div class="relative"><input class="w-full px-space-md py-space-sm rounded-xl bg-surface-container text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest placeholder:text-outline transition-colors" placeholder="Masukkan alamat surel Anda" type="email"/><button class="absolute right-1.5 top-1.5 bottom-1.5 px-space-md rounded-lg bg-primary text-on-primary font-label-sm text-label-sm hover:bg-primary-container hover:text-on-primary-container transition-colors" type="button">Daftar</button></div><span class="font-label-sm text-label-sm text-on-surface-variant">Privasi Anda terjamin. Kami hanya menyapa saat jamuan istimewa tiba.</span></form></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><p>© 2024 Rasa Nusantara. Seluruh Hak Cipta Dilindungi Undang-Undang.</p><div class="flex items-center gap-space-lg"><a class="hover:text-on-surface transition-colors" data-path="kontak-lokasi" href="#">Syarat Reservasi</a><a class="hover:text-on-surface transition-colors" data-path="kontak-lokasi" href="#">Kebijakan Privasi</a><a class="hover:text-on-surface transition-colors" data-path="kontak-lokasi" href="#">Tata Etika Saung</a></div></div></div></footer></body></html>

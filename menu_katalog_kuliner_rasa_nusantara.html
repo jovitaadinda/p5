@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-tint":"#a43c1b","secondary":"#8f4e00","surface-container-highest":"#eae1de","on-surface":"#1f1b1a","primary-fixed":"#ffdbd1","on-background":"#1f1b1a","background":"#fff8f6","secondary-fixed-dim":"#ffb77a","tertiary":"#1e6133","surface-container":"#f5ecea","inverse-primary":"#ffb59f","on-primary-fixed":"#3a0a00","surface-variant":"#eae1de","surface-container-lowest":"#ffffff","on-secondary-container":"#6d3a00","on-error":"#ffffff","inverse-on-surface":"#f8efed","on-tertiary-container":"#c2ffc9","secondary-container":"#fea047","on-tertiary-fixed-variant":"#0a5226","secondary-fixed":"#ffdcc2","on-secondary":"#ffffff","primary-container":"#b84a28","error-container":"#ffdad6","tertiary-fixed-dim":"#92d69d","error":"#ba1a1a","on-primary":"#ffffff","on-secondary-fixed":"#2e1500","on-surface-variant":"#57423c","surface-container-low":"#fbf2ef","primary-fixed-dim":"#ffb59f","on-primary-fixed-variant":"#842504","primary":"#973312","outline":"#8b716a","surface":"#fff8f6","on-tertiary-fixed":"#00210b","tertiary-container":"#397a4a","on-error-container":"#93000a","tertiary-fixed":"#adf3b8","outline-variant":"#dec0b8","surface-bright":"#fff8f6","surface-container-high":"#efe6e4","inverse-surface":"#342f2e","surface-dim":"#e1d8d6","on-tertiary":"#ffffff","on-primary-container":"#ffece7","on-secondary-fixed-variant":"#6d3a00"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","space-lg":"1.5rem","gutter":"1.5rem","margin-sm":"1rem","gutter-lg":"2rem","gutter-sm":"1rem","space-xl":"2.5rem","margin-lg":"3rem","space-sm":"0.5rem","space-md":"1rem","space-xs":"0.25rem"},"fontFamily":{"headline-lg-mobile":["Noto Serif"],"title-md":["Plus Jakarta Sans"],"display":["Noto Serif"],"label-md":["Plus Jakarta Sans"],"display-mobile":["Noto Serif"],"body-sm":["Plus Jakarta Sans"],"title-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg":["Noto Serif"],"headline-sm":["Noto Serif"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-md":["Noto Serif"]},"fontSize":{"headline-lg-mobile":["30px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"title-md":["16px",{"lineHeight":"22px","letterSpacing":"0.005em","fontWeight":"600"}],"display":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.06em","fontWeight":"600"}],"display-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"title-lg":["18px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"700"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-sm":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.04em","fontWeight":"600"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script><link rel="stylesheet" href="menu_katalog_kuliner_rasa_nusantara.css">
+</head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(35,31,30,0.05)]"><div class="h-20 max-w-7xl mx-auto px-margin md:px-margin-lg flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="beranda" href="#"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[24px]">restaurant_menu</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary leading-none tracking-tight">Rasa Nusantara</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-0.5">Artisanal Dining</span></div></a></div><nav class="hidden xl:flex items-center gap-gutter" data-active-classes="text-primary font-bold after:w-full"><a class="relative py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all" data-path="beranda" href="#">Beranda</a><a class="relative py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all" data-path="menu-katalog" href="#">Menu &amp; Katalog</a><a class="relative py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all" data-path="reservasi-saung-meja" href="#">Reservasi Saung &amp; Meja</a><a class="relative py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all" data-path="kisah-kami" href="#">Kisah Kami</a><a class="relative py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all" data-path="kontak-lokasi" href="#">Kontak &amp; Lokasi</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm rounded-xl font-label-md text-label-md bg-surface-container-high text-on-surface hover:bg-surface-container-highest hover:text-on-surface transition-colors shadow-sm" data-path="pesan-antar" href="#">Pesan Antar</a><a class="inline-flex items-center justify-center px-space-md py-space-sm rounded-xl font-label-md text-label-md bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container transition-all shadow-sm" data-path="reservasi-saung-meja" href="#">Reservasi Meja</a><div class="flex items-center gap-space-xs pl-space-xs"><a aria-label="Keranjang Pesanan" class="w-10 h-10 rounded-xl flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors relative" data-path="keranjang-pesanan" href="#"><span class="material-symbols-outlined text-[22px]">local_mall</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-secondary-container"></span></a><a aria-label="Profil Pelanggan" class="w-10 h-10 rounded-xl flex items-center justify-center hover:bg-surface-container-high transition-colors" data-path="profil-pelanggan" href="#"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></a></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Editorial Header & Discovery Intro -->
+<section class="relative w-full overflow-hidden bg-surface-container-low py-space-xl">
+<!-- Subtle Ambient Warm Glows -->
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-primary/5 blur-3xl pointer-events-none"></div>
+<div class="absolute left-1/3 -bottom-20 w-80 h-80 rounded-full bg-secondary-container/10 blur-2xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-margin md:px-margin-lg relative z-10">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg pb-space-lg">
+<div class="max-w-3xl flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+              Khazanah Rasa Nusantara
+            </span>
+<span class="text-on-surface-variant font-label-sm text-label-sm tracking-widest uppercase">Edisi Jamuan Rempah 2024</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg lg:text-display lg:font-display text-on-surface tracking-tight leading-tight">
+            Katalog Hidangan <br class="hidden sm:inline"/>
+<span class="text-primary italic font-normal">Rempah Pusaka</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed pt-space-xs max-w-2xl">
+            Ratusan resep pusaka autentik dari pelataran Sumatra hingga perairan Maluku. Dipanggang di atas bara arang kelapa, direndam bumbu sangrai berjam-jam, dan disajikan dengan penuh takzim.
+          </p>
+</div>
+<!-- Curated Stats / Trust Badges -->
+<div class="flex items-center gap-space-lg pt-space-sm lg:pt-0">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-bold">12</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Wilayah Rempah</span>
+</div>
+<div class="w-px h-10 bg-outline-variant/40"></div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-bold">48+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Menu Terkurasi</span>
+</div>
+<div class="w-px h-10 bg-outline-variant/40"></div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-tertiary font-bold">100%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Bahan Alami Lokal</span>
+</div>
+</div>
+</div>
+<!-- Integrated Interactive Filter Bar -->
+<div class="w-full bg-surface-container-lowest rounded-2xl shadow-md p-space-md lg:p-space-lg flex flex-col gap-space-md">
+<!-- Row 1: Search & Heat Level & Diet Quick Dropdowns -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<!-- Instant Search -->
+<div class="md:col-span-6 relative">
+<span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full pl-12 pr-space-md py-3 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="dishSearchInput" placeholder="Cari hidangan, bahan rempah (keluak, kecombrang, lengkuas)..." type="text"/>
+<span class="absolute right-space-md top-1/2 -translate-y-1/2 hidden md:inline-flex px-2 py-0.5 rounded text-[10px] font-label-sm bg-surface-container-highest text-on-surface-variant font-mono">⌘K</span>
+</div>
+<!-- Spice Scale Filter -->
+<div class="md:col-span-3 flex flex-col">
+<label class="font-label-sm text-label-sm text-on-surface-variant mb-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">whatshot</span>
+              Tingkat Kepedasan:
+            </label>
+<select class="w-full px-space-md py-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20 cursor-pointer" id="spiceFilter">
+<option value="all">Semua Derajat Pedas</option>
+<option value="0">Tidak Pedas (Gurih Wangi)</option>
+<option value="1">Sedang (Hangat Merica)</option>
+<option value="2">Pedas Mantap (Cabai Rawit Merah)</option>
+<option value="3">Sangar (Ulekan Sambal Keringat)</option>
+</select>
+</div>
+<!-- Diet / Preference Selector -->
+<div class="md:col-span-3 flex flex-col">
+<label class="font-label-sm text-label-sm text-on-surface-variant mb-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">eco</span>
+              Preferensi Bahan:
+            </label>
+<select class="w-full px-space-md py-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20 cursor-pointer" id="dietFilter">
+<option value="all">Seluruh Preferensi</option>
+<option value="beef">Daging Sapi &amp; Sengkel</option>
+<option value="poultry">Unggas &amp; Bebek</option>
+<option value="seafood">Seafood Segar &amp; Gurame</option>
+<option value="plant">Vegetarian / Nabati</option>
+</select>
+</div>
+</div>
+<!-- Row 2: Regional & Banquet Category Tabs (Horizontal Scrollable) -->
+<div class="pt-space-xs flex items-center gap-2 overflow-x-auto no-scrollbar scroll-smooth">
+<button class="category-btn active px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-inverse-surface text-inverse-on-surface shadow-sm" data-category="all">
+            Semua Menu
+          </button>
+<button class="category-btn px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-surface-container text-on-surface hover:bg-surface-container-high" data-category="minang">
+            Minang &amp; Melayu
+          </button>
+<button class="category-btn px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-surface-container text-on-surface hover:bg-surface-container-high" data-category="jawa">
+            Jawa Keraton
+          </button>
+<button class="category-btn px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-surface-container text-on-surface hover:bg-surface-container-high" data-category="pasundan">
+            Pasundan
+          </button>
+<button class="category-btn px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-surface-container text-on-surface hover:bg-surface-container-high" data-category="bali">
+            Bali &amp; Lombok
+          </button>
+<button class="category-btn px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-surface-container text-on-surface hover:bg-surface-container-high" data-category="sulawesi">
+            Sulawesi &amp; Maluku
+          </button>
+<button class="category-btn px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim" data-category="bancakan">
+            Bancakan Tampah Besar
+          </button>
+<button class="category-btn px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-tertiary-fixed text-on-tertiary-fixed hover:bg-tertiary-fixed-dim" data-category="herbal">
+            Minuman Herbal &amp; Jamu
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Notification Banner for Order Counter / Fast Basket Preview -->
+<section class="w-full bg-primary py-space-sm px-margin md:px-margin-lg text-on-primary">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-space-sm font-body-sm text-body-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container animate-ping"></span>
+<span><strong>Layanan Dapur Hari Ini:</strong> Estimasi pengantaran pesanan hangat langsung dari tungku kayu 35-45 menit.</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed">Bebas Ongkir Pengantaran Area Jakarta &amp; Bali Min. Rp 200rb</span>
+</div>
+</div>
+</section>
+<!-- Culinary Catalog Cards Section (3-4 Columns Bento Responsive) -->
+<section class="w-full py-space-xl px-margin md:px-margin-lg max-w-7xl mx-auto">
+<!-- Grid Header Filter State Indicator -->
+<div class="flex items-center justify-between pb-space-lg">
+<div class="flex items-baseline gap-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">Pilihan Jamuan Utama</h2>
+<span class="text-on-surface-variant font-label-sm text-label-sm" id="dishCountLabel">Menampilkan 9 Racikan Istimewa</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden sm:inline">Urutkan:</span>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container font-label-sm text-label-sm text-on-surface flex items-center gap-1 hover:bg-surface-container-high transition-colors">
+<span>Paling Diminati</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Dish Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg" id="catalogGrid">
+<!-- Card 1: Rendang Daging Toko Tua 12 Jam -->
+<article class="dish-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-cat="minang" data-diet="beef" data-spice="2">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up artisanal authentic Indonesian Rendang Daging Toko Tua. Dark caramelized coconut beef slow-cooked to mahogany brown perfection, garnished with aromatic kaffir lime leaves, fresh red chili slivers, and whole star anise on an antique stoneware plate. Soft natural morning window light, warm terracotta and teak background tone, 8k culinary editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4EVcxjWwJGmzO9hQtc_O8ISlX83nZt-8SUZTh36onZvzB3hgIN4L1SUHqkCa3jSnFJQ6KWzYsRZfc2THfXftG_8byZ5XmWk38W7qmAs9pZvZs9Ri9j8Ox3Za1XTWLlGRS_6KejpZVH6JHfdGNhwlAdTGiiUk_SBJ22oRRtES7XUDV6ncoojhkFD_fI0WlcB4odU4WuyUgh9rM9uLgU_1kPP0R410fVuZdmPxSr6I"/>
+<div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm font-bold shadow-xs">
+              Minangkabau
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold shadow-xs">
+              Slow Cook 12 Jam
+            </span>
+</div>
+<!-- Heat Level Indicator -->
+<div class="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-inverse-surface/85 backdrop-blur text-inverse-on-surface flex items-center gap-0.5 text-[11px] font-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-outline-variant">whatshot</span>
+<span class="ml-1 text-[10px]">Pedas Mantap</span>
+</div>
+</div>
+<div class="p-space-md lg:p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">grass</span>
+                Kelapa Parut Sangrai &amp; Lengkuas
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Tungku Kayu</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+              Rendang Daging Toko Tua 12 Jam
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Daging sengkel pilihan dimasak perlahan bersama perasan santan murni dan 16 jenis rempah sangrai hingga minyak berkaramel gurih legam.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low/50 p-2.5 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Harga Porsi</span>
+<span class="font-title-md text-title-md text-primary font-bold">Rp 85.000</span>
+</div>
+<button class="add-to-cart-btn px-3.5 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all flex items-center gap-1.5 shadow-sm" data-name="Rendang Daging Toko Tua 12 Jam" data-price="85000">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Pesan</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2: Rawon Sengkel Bumbu Keluak Hitam -->
+<article class="dish-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-cat="jawa" data-diet="beef" data-spice="1">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A luxurious deep black Indonesian Rawon Sengkel beef soup served in a handmade dark clay bowl. The soup features tender braised beef shank cuts, deep jet-black aromatic broth made from fermented keluak nuts, topped with blanched mung bean sprouts, salted duck egg halves, and crisp emping crackers on a weathered teak mat. Warm editorial dining lighting, rich depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0onMJxFM3MrWuu2v44sdBufc3UybcC5HStUduN2Raywc-iXeuvbxek22LspMoMdtkswg6KQHNZVUQPFbYwClYaNe1ABRIjWnQRkonfqT3-rfDBPIabsuGXkiJdEuCxpf4iR4-vZ7p0xQLW2Q-zZ_hmATqAVg5aEr-WwN7JAo8dodwx7F7nJbxF3x7mCQmq1yJ4akmoGZpqtIzaKKfI1r43QJ-VApzFhaeR3OuuiQ"/>
+<div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm font-bold shadow-xs">
+              Jawa Timur
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm shadow-xs">
+              Keluak Tua Pilihan
+            </span>
+</div>
+<div class="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-inverse-surface/85 backdrop-blur text-inverse-on-surface flex items-center gap-0.5 text-[11px] font-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-outline-variant">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-outline-variant">whatshot</span>
+<span class="ml-1 text-[10px]">Sedang Gurih</span>
+</div>
+</div>
+<div class="p-space-md lg:p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">spa</span>
+                Keluak Hitam &amp; Serai Wangi
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Khas Surabaya</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+              Rawon Sengkel Bumbu Keluak Hitam
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Kuah hitam legam pekat dari fermentasi buah keluak matang pohon disajikan dengan potongan sengkel empuk, tauge pendek, dan telur asin masir.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low/50 p-2.5 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Harga Porsi</span>
+<span class="font-title-md text-title-md text-primary font-bold">Rp 72.000</span>
+</div>
+<button class="add-to-cart-btn px-3.5 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all flex items-center gap-1.5 shadow-sm" data-name="Rawon Sengkel Bumbu Keluak Hitam" data-price="72000">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Pesan</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 3: Ayam Betutu Khas Gilimanuk 1 Ekor -->
+<article class="dish-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-cat="bali" data-diet="poultry" data-spice="3">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Whole authentic Balinese Ayam Betutu roasted wrapped in banana and areca leaves, presented on a woven bamboo tampah. Glistening golden-yellow turmeric bumbu genep glaze with bird's eye chili, lemongrass stems, fried peanuts, and vibrant kangkung plecing on the side. Atmospheric warm light, cultural Balinese luxury presentation, cinematic food photo." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArtRx1GmyJOI_RpCNQnsr_wxlttU3g4vjWRKOJCVUggPL6hPgLxAqVMsrPR0Wj39zW6VjBjnKPvOGWwjMyyCmIOX__zVXCiNepWLEm1przZLLmOEoUWJUVsSIXZpG43I5vrsXkqPbQUo4MRoUBQux4Vo-sB_hZqKE3BRHRmxdHvEtwpTzvYucLsyCtnYtBh2Adwd9aWweYYZXFDe6omnRQtuMv41qKVuk0zqJXC4w"/>
+<div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm font-bold shadow-xs">
+              Gilimanuk, Bali
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold shadow-xs">
+              1 Ekor Utuh
+            </span>
+</div>
+<div class="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-inverse-surface/85 backdrop-blur text-inverse-on-surface flex items-center gap-0.5 text-[11px] font-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="ml-1 text-[10px]">Sangar</span>
+</div>
+</div>
+<div class="p-space-md lg:p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+                Bumbu Genep 15 Rempah
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Bakar Daun Pisang</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+              Ayam Betutu Khas Gilimanuk (1 Ekor)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Ayam kampung muda dipijat ramuan bumbu genep basah berlimpah cabai rawit, lalu dibungkus pelepah pinang dan dipanggang sekam lambat.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low/50 p-2.5 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Harga Porsi (Utuh)</span>
+<span class="font-title-md text-title-md text-primary font-bold">Rp 120.000</span>
+</div>
+<button class="add-to-cart-btn px-3.5 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all flex items-center gap-1.5 shadow-sm" data-name="Ayam Betutu Gilimanuk" data-price="120000">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Pesan</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 4: Sate Lilit Ikan Tenggiri Bali -->
+<article class="dish-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-cat="bali" data-diet="seafood" data-spice="1">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Authentic Balinese Sate Lilit Ikan Tenggiri skewered on fragrant thick fresh lemongrass stalks. Fresh minced mackerel fish blended with grated young coconut, turmeric paste, and aromatic lime leaves, gently charred over coconut husk embers. Served alongside Sambal Matah and lime wedges on a terracotta platter. Warm editorial dining scene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0MzK4DeazkVXzUXGSwLHxYbYhzSfKCOfRXKUNyB4XCORos-Tv85fJhJZzJvgsYbQB-ZDOvGZMueuWNQ2-N-KA2tiBHgRccLLQCOpCcz78i0keVwDIbNAJSL1ieW9H4fLqVsTynJqoHHCG-57oVfTm4F2pvuxshjgCYCwb2jmh2ER0g_SOmVxl8UNcanIXEJ5sSihFgVebg_pVJU9-8UUMupadlkyNJVEmOVTEIvY"/>
+<div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm font-bold shadow-xs">
+              Klungkung, Bali
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm shadow-xs">
+              Isi 8 Batang
+            </span>
+</div>
+<div class="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-inverse-surface/85 backdrop-blur text-inverse-on-surface flex items-center gap-0.5 text-[11px] font-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-outline-variant">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-outline-variant">whatshot</span>
+<span class="ml-1 text-[10px]">Hangat Rempah</span>
+</div>
+</div>
+<div class="p-space-md lg:p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">set_meal</span>
+                Tenggiri Laut &amp; Batang Serai
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Panggangan Arang</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+              Sate Lilit Ikan Tenggiri Bali
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Daging ikan tenggiri segar cincang halus dipadu parutan kelapa muda, kunyit segar, dan dililitkan pada batang serai wangi yang harum saat terpanggang.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low/50 p-2.5 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Harga Porsi (8 Tusuk)</span>
+<span class="font-title-md text-title-md text-primary font-bold">Rp 58.000</span>
+</div>
+<button class="add-to-cart-btn px-3.5 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all flex items-center gap-1.5 shadow-sm" data-name="Sate Lilit Ikan Tenggiri" data-price="58000">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Pesan</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 5: Coto Makassar Kuah Kacang Rempah -->
+<article class="dish-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-cat="sulawesi" data-diet="beef" data-spice="1">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Coto Makassar soup served in a handcrafted clay bowl alongside woven Ketupat Daun Pandan envelopes and lime wedges. Steaming rich peanut-beef broth seasoned with 40 Indonesian spices, tender beef slices, topped with chopped Chinese celery and fried shallots. Moody dark wooden restaurant table setting, warm amber lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkOUlJBxazW33eV67ARjlvroH5Yl6amS6B6gc3FVezT4Ml6Qr07JS_Gtt-pGxWZdnOABztej_DxUcXMPPO-HeS5v-QXd5DrBmlUwTEAtmqGFImp5zjaRF-nn801LV-TiLyy0ZjBCaW7H5I2BXpzTCSBL0WQQXO3Ko31jaQxSesjKxmoaB00K7Wk0YnBc4j4P5rw93a2rZ6gMlY-Qxd-PxCAF8nnurOh6zNaG-jf6U"/>
+<div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm font-bold shadow-xs">
+              Sulawesi Selatan
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm shadow-xs">
+              Kuah Tajin Beras
+            </span>
+</div>
+<div class="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-inverse-surface/85 backdrop-blur text-inverse-on-surface flex items-center gap-0.5 text-[11px] font-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-outline-variant">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-outline-variant">whatshot</span>
+<span class="ml-1 text-[10px]">Hangat Merica</span>
+</div>
+</div>
+<div class="p-space-md lg:p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">grain</span>
+                Kacang Tuban &amp; Air Cucian Beras
+              </span>
+<span class="font-label-sm text-label-sm text-outline">+ Ketupat Daun</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+              Coto Makassar Kuah Kacang Rempah
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Racikan legendaris 40 jenis rempah (rampah patangpulo) berpadu sangrai kacang tanah gurih dan rebusan daging tenderloin yang lumer di mulut.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low/50 p-2.5 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Harga Porsi</span>
+<span class="font-title-md text-title-md text-primary font-bold">Rp 68.000</span>
+</div>
+<button class="add-to-cart-btn px-3.5 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all flex items-center gap-1.5 shadow-sm" data-name="Coto Makassar Kuah Kacang" data-price="68000">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Pesan</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 6: Gurame Bakar Bumbu Cobek Sunda -->
+<article class="dish-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-cat="pasundan" data-diet="seafood" data-spice="2">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Whole grilled Sundanese Gurame fish smothered in fresh stone mortar bumbu cobek sauce with pounded kencur aromatic ginger, shallots, bird's eye chilies, and lime juice. Served on a dark green banana leaf platter with lalapan raw vegetables like cucumber and kemangi basil. Warm rustic Indonesian dining aesthetic, close up." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBayW_heGZ0gFZLqq1mFN3XHBGQX7m_N2TLN0LLrlDFIrgOWar1IV4g4rhDjwl5j_dhDdyqa4Z1A9V8tqJOaPx24jYk-3BVCxkbYHpG24qFPxybGK7RiD9GGWUlErlgoOE3zmcSz1_yZgjxkKfYRIWXYSPHIKxKaH7R9767lOpkdWGmUnfUQG6lY3gesuJP3Z5_vo_6p0edIrTy5z1ztfCNO4MHG7lOSFVUIVM4Fk"/>
+<div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm font-bold shadow-xs">
+              Priangan, Sunda
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold shadow-xs">
+              Tangkapan Kolam Alami
+            </span>
+</div>
+<div class="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-inverse-surface/85 backdrop-blur text-inverse-on-surface flex items-center gap-0.5 text-[11px] font-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-outline-variant">whatshot</span>
+<span class="ml-1 text-[10px]">Pedas Segar</span>
+</div>
+</div>
+<div class="p-space-md lg:p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_florist</span>
+                Kencur Segar &amp; Jeruk Limau
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Bakar Cobek Batu</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+              Gurame Bakar Bumbu Cobek Sunda
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Ikan gurame segar dibakar dengan arang batok kelapa, diguyur sambal cobek ulek kasar kencur harum, cabai rawit hijau, dan perasan jeruk limau segar.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low/50 p-2.5 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Harga Porsi (700 gram)</span>
+<span class="font-title-md text-title-md text-primary font-bold">Rp 95.000</span>
+</div>
+<button class="add-to-cart-btn px-3.5 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all flex items-center gap-1.5 shadow-sm" data-name="Gurame Bakar Bumbu Cobek" data-price="95000">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Pesan</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 7: Nasi Liwet Bancakan Komplit Tampah 4 Porsi -->
+<article class="dish-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 md:col-span-2 lg:col-span-1" data-cat="bancakan" data-diet="poultry" data-spice="1">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Grand Indonesian communal feast banquet called Nasi Liwet Bancakan served on an oversized round woven bamboo tampah lined with fresh glossy banana leaves. Centered with aromatic coconut rice topped with fried anchovies and petai beans, surrounded by spiced fried chicken, telor pindang, sayur lodeh, fried tempeh and tofu, and assortment of freshly ground sambal bowls. Warm convivial family dining atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0zsvcnW3aMfwQxiAwWyAb6sDqDLh35A98AgyE1uUwxztI6R7FzjzIK7xevL1AXZJRHhkv8t_MTHT_0OLFRiL8tquHc1W4rQIDrKm_-aHJUG8UYQ60AibwiflfWiJxdB4xzTswBx7mNtUN2PJxRQAcl0_v9x9V2aqi3JfcHSvzwcbyiXzO7hb3XethC7khiFOKpUCuMeQkrYgiOOvhpxYY__R4vZ6HtoY6cuzmvvo"/>
+<div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold shadow-xs">
+              Bancakan Keluarga
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/95 backdrop-blur text-on-surface font-label-sm text-label-sm shadow-xs">
+              Porsi 4-5 Orang
+            </span>
+</div>
+<div class="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-inverse-surface/85 backdrop-blur text-inverse-on-surface flex items-center gap-0.5 text-[11px] font-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary-container" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-outline-variant">whatshot</span>
+<span class="material-symbols-outlined text-[13px] text-outline-variant">whatshot</span>
+<span class="ml-1 text-[10px]">Gurih Daun Salam</span>
+</div>
+</div>
+<div class="p-space-md lg:p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">soup_kitchen</span>
+                Tampah Anyaman Bambu Tradisional
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Lengkap 8 Lauk</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+              Nasi Liwet Bancakan Komplit (4 Porsi)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Nasi liwet santan gurih bertabur teri medan &amp; petai, ayam goreng lengkuas, tahu-tempe bacem, telur pindang, urap sayur, dan lalapan segar.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low/50 p-2.5 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Harga Set Tampah</span>
+<span class="font-title-md text-title-md text-primary font-bold">Rp 260.000</span>
+</div>
+<button class="add-to-cart-btn px-3.5 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all flex items-center gap-1.5 shadow-sm" data-name="Nasi Liwet Bancakan Tampah" data-price="260000">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Pesan</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 8: Es Cendol Durian Nangka Gula Aren Organik -->
+<article class="dish-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-cat="herbal" data-diet="plant" data-spice="0">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artisanal Indonesian dessert Es Cendol Durian in a fluted glass goblet. Layers of rich dark liquid organic palm sugar syrup at the base, freshly pressed coconut milk cream, emerald green pandan jelly cendol droplets, topped with generous fresh creamy durian pulp and fragrant yellow jackfruit cubes. Shaved ice peaks, bright refreshing lighting, luxury dessert photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoYEtMooOjR36p5TatU3im9sxJjR7rO-cyc-Nlh6e2cDpOf1TjUiocdrT0FIUkL1gM_t-Qud3wyEGwShEFoo2m8ogp4ujld7QcJOr09twj26XsMMFWt7efKO94aN7JQp8SaNxUH-kZeph8NDw3EnyRLp2lSPt0pkmuhLPcifUed2T7pLUZwoogrCPyNOmvD8lNXa_QJKtvsoOGEDXvzXCGHLjA4QMF_9cnc056jTM"/>
+<div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm font-bold shadow-xs">
+              Minuman Penutup
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold shadow-xs">
+              Durian Montong Asli
+            </span>
+</div>
+<div class="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-inverse-surface/85 backdrop-blur text-inverse-on-surface flex items-center gap-0.5 text-[11px] font-label-sm">
+<span class="material-symbols-outlined text-[13px] text-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">ac_unit</span>
+<span class="ml-1 text-[10px]">Manis Segar Dingin</span>
+</div>
+</div>
+<div class="p-space-md lg:p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">eco</span>
+                Gula Aren Lebak &amp; Daun Suji
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Penyegar Alami</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+              Es Cendol Durian Nangka Gula Aren
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Bulir cendol tepung beras kenyal perasan daun suji murni, dipadu santan kelapa peras pertama, lelehan kental gula aren organik dan daging durian legit.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low/50 p-2.5 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Harga Porsi</span>
+<span class="font-title-md text-title-md text-primary font-bold">Rp 35.000</span>
+</div>
+<button class="add-to-cart-btn px-3.5 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all flex items-center gap-1.5 shadow-sm" data-name="Es Cendol Durian Nangka" data-price="35000">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Pesan</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 9: Jamu Kunyit Asam & Beras Kencur Dapur Keraton -->
+<article class="dish-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-cat="herbal" data-diet="plant" data-spice="0">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Indonesian Jamu herbal elixirs in elegant ribbed glass carafes and tumblers. Glowing golden-amber Jamu Kunyit Asam with fresh turmeric rhizomes and tamarind pods nearby, accompanied by cloudy ivory Beras Kencur with cinnamon bark sticks on a carved dark wood board. Elegant botanical wellness styling, soft daylight illumination." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQqs-SuPjel-5A8t2oE4WEVJY8WGhorJIOmEJioNwuND9RUw5yWfVpKEf6DwgV_71-f8nYwV9IDvGRT6CsVvf7kNrVlrxWNqhaqNOAjIWp1MK1X8sfFG_SFBhbdXKnGiCgRU2xbyJpv6iboVx6LOaTGgrc3D9daXuaAVd9opIRLFY90NP4Zxw13xDuRlI4DVTq8FAL4UD5B0F_zwIRNxgRhxfpZJi6xN1sm1u5EUA"/>
+<div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm font-bold shadow-xs">
+              Resep Keraton
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold shadow-xs">
+              Herbal Alami 100%
+            </span>
+</div>
+<div class="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-inverse-surface/85 backdrop-blur text-inverse-on-surface flex items-center gap-0.5 text-[11px] font-label-sm">
+<span class="material-symbols-outlined text-[13px] text-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="ml-1 text-[10px]">Hangat &amp; Bugar</span>
+</div>
+</div>
+<div class="p-space-md lg:p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_pharmacy</span>
+                Kunyit Empu, Asam Jawa &amp; Kencur
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Botol Kaca 350ml</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+              Jamu Kunyit Asam &amp; Beras Kencur
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Rebusan rimpang kunyit empu segar, asam jawa madura, dan racikan beras sangrai berpadu kencur wangi berkhasiat menyegarkan raga.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low/50 p-2.5 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Harga Porsi (Kembar)</span>
+<span class="font-title-md text-title-md text-primary font-bold">Rp 28.000</span>
+</div>
+<button class="add-to-cart-btn px-3.5 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all flex items-center gap-1.5 shadow-sm" data-name="Jamu Racikan Dapur Keraton" data-price="28000">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Pesan</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Sambal Pusaka Curated Selector (Specialized Component) -->
+<section class="w-full bg-surface-container-high py-space-xl my-space-lg">
+<div class="max-w-7xl mx-auto px-margin md:px-margin-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Pelengkap Suci Santapan</span>
+<h2 class="font-headline-md text-headline-md text-on-surface pt-1">
+            Empat Sambal Pusaka Cobek Batu
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Diulek dadakan menggunakan cobek batu kali Merapi sesaat sebelum dihidangkan ke meja Anda untuk mengunci minyak atsiri cabai dan terasi.
+        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Sambal 1: Sambal Matah Bali -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">Bali</span>
+<div class="flex items-center text-primary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+</div>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Sambal Matah Iris</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Irisan halus bawang merah brebes, serai, daun jeruk, dan siraman minyak kelapa tandusan panas.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary font-bold">Rp 12.000</span>
+<button class="add-to-cart-btn px-3 py-1.5 rounded-lg bg-surface-container hover:bg-primary hover:text-on-primary font-label-sm text-label-sm transition-colors" data-name="Sambal Matah Iris" data-price="12000">
+              + Cobek
+            </button>
+</div>
+</div>
+<!-- Sambal 2: Sambal Ijo Teri Medan -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">Minang</span>
+<div class="flex items-center text-primary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+</div>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Sambal Ijo Teri Renyah</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Cabai hijau besar kukus ulek kasar berpadu gurihnya taburan ikan teri medan goreng renyah dan tomat hijau.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary font-bold">Rp 14.000</span>
+<button class="add-to-cart-btn px-3 py-1.5 rounded-lg bg-surface-container hover:bg-primary hover:text-on-primary font-label-sm text-label-sm transition-colors" data-name="Sambal Ijo Teri Medan" data-price="14000">
+              + Cobek
+            </button>
+</div>
+</div>
+<!-- Sambal 3: Sambal Terasi Bakar Juwana -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">Jawa Tengah</span>
+<div class="flex items-center text-primary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+</div>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Sambal Terasi Bakar Juwana</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Terasi udang rebon pesisir Juwana dibakar daun pisang, diulek bersama cabai rawit merah petik pohon dan gula aren.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary font-bold">Rp 12.000</span>
+<button class="add-to-cart-btn px-3 py-1.5 rounded-lg bg-surface-container hover:bg-primary hover:text-on-primary font-label-sm text-label-sm transition-colors" data-name="Sambal Terasi Bakar Juwana" data-price="12000">
+              + Cobek
+            </button>
+</div>
+</div>
+<!-- Sambal 4: Sambal Dabu-Dabu Manado -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">Manado</span>
+<div class="flex items-center text-primary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">whatshot</span>
+</div>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Sambal Dabu-Dabu Lemong</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Potongan dadu tomat merah-hijau segar, cabai rawit pedas, bawang merah, dan siraman perasan jeruk cui Manado.
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary font-bold">Rp 12.000</span>
+<button class="add-to-cart-btn px-3 py-1.5 rounded-lg bg-surface-container hover:bg-primary hover:text-on-primary font-label-sm text-label-sm transition-colors" data-name="Sambal Dabu-Dabu Lemong" data-price="12000">
+              + Cobek
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Catering & Large Communal Banquet Section (Bancakan Prasmanan) -->
+<section class="w-full py-space-xl px-margin md:px-margin-lg max-w-7xl mx-auto">
+<div class="bg-inverse-surface text-inverse-on-surface rounded-3xl overflow-hidden shadow-xl grid grid-cols-1 lg:grid-cols-12 relative">
+<!-- Decorative background pattern overlay -->
+<div class="absolute inset-0 opacity-5 pointer-events-none bg-[radial-gradient(#ffdbd1_1px,transparent_1px)] [background-size:16px_16px]"></div>
+<div class="lg:col-span-7 p-space-lg lg:p-space-xl flex flex-col justify-between gap-space-lg relative z-10">
+<div class="flex flex-col gap-space-sm">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm w-fit">
+<span class="material-symbols-outlined text-[16px]">diversity_3</span>
+            Katering &amp; Jamuan Prasmanan Kantor
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-inverse-on-surface font-headline-lg leading-tight">
+            Rayakan Momen Kebersamaan dengan Bancakan Pusaka
+          </h2>
+<p class="font-body-md text-body-md text-surface-variant leading-relaxed">
+            Menghadirkan kehangatan tradisi santap komunal di kantor, kediaman pribadi, maupun ruang pertemuan. Tersedia paket prasmanan tampah tembaga, pondokan live sate arang, dan saji daun pisang memanjang hingga 500 porsi.
+          </p>
+</div>
+<!-- Service Specs Points -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter pt-space-xs">
+<div class="flex flex-col gap-1">
+<span class="material-symbols-outlined text-secondary-container text-[24px]">soup_kitchen</span>
+<span class="font-title-md text-title-md text-inverse-on-surface">Peralatan Tembaga</span>
+<span class="font-body-sm text-body-sm text-surface-variant">Tata meja etnik berkelas</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="material-symbols-outlined text-secondary-container text-[24px]">person_apron</span>
+<span class="font-title-md text-title-md text-inverse-on-surface">Pramusaji Berbusana Adat</span>
+<span class="font-body-sm text-body-sm text-surface-variant">Layanan ramah penuh takzim</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="material-symbols-outlined text-secondary-container text-[24px]">timer</span>
+<span class="font-title-md text-title-md text-inverse-on-surface">Pemesanan H-3</span>
+<span class="font-body-sm text-body-sm text-surface-variant">Bebas uji rasa &amp; konsultasi</span>
+</div>
+</div>
+<div class="pt-space-md flex flex-wrap items-center gap-space-md">
+<a class="px-space-lg py-3 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-all flex items-center gap-2 shadow-md" data-path="reservasi-saung-meja" href="#">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span>Konsultasi Paket Katering</span>
+</a>
+<a class="px-space-md py-3 rounded-xl bg-surface-container/20 text-inverse-on-surface hover:bg-surface-container/30 transition-all font-label-md text-label-md flex items-center gap-2" href="https://wa.me/" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Hubungi Sp姬ialis Jamuan via WhatsApp</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-5 relative min-h-[300px] lg:min-h-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="An exquisite high-end corporate and family Indonesian banquet catering buffet setup. Polished hammered copper chafing dishes lined with banana leaves, long rustic teak wooden communal tables decorated with fresh jasmine and orchids. Professional Indonesian catering staff wearing modern batik serving warm coconut broth soups and skewers. Ambient atmospheric warm lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbLFrR1kzAufgX1Kpi0wFGaprhjR97etZdt5LOlZK0Kd1fK9qs-GlJm2_W1LdsKrp8_4yta8M84QnLMriDuUGJ2g3MmzUFyfXp5cxoSqSvzfgUH21jpR_zNHT9R6d_TY9ZOYL0cRtKqWCAXvPDW-YbtW0KkqNwjt63OOW9iZATCkHxSY5xb1XCjPSH2cQw4QdhIMYX1k4oSs5RzfH_OP8YuwXdUfADU43lMV06AqI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-transparent to-transparent lg:hidden"></div>
+</div>
+</div>
+</section>
+<!-- Floating Toast Order Notification Indicator (Vanilla JS Driven) -->
+<div class="fixed bottom-6 right-6 z-40 bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-2xl shadow-xl flex items-center gap-space-md transition-all duration-300 transform translate-y-24 opacity-0 pointer-events-none" id="cartToast">
+<div class="w-9 h-9 rounded-xl bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-inverse-on-surface" id="toastItemName">Menu ditambahkan</span>
+<span class="font-body-sm text-body-sm text-surface-variant">Siap diantar dari dapur sangrai.</span>
+</div>
+<a class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high transition-colors" data-path="keranjang-pesanan" href="#">
+      Lihat Keranjang
+    </a>
+</div>
+</div>
+<script>
+  (function initCatalogInteractions() {
+    const searchInput = document.getElementById('dishSearchInput');
+    const spiceFilter = document.getElementById('spiceFilter');
+    const dietFilter = document.getElementById('dietFilter');
+    const categoryButtons = document.querySelectorAll('.category-btn');
+    const cards = document.querySelectorAll('.dish-card');
+    const countLabel = document.getElementById('dishCountLabel');
+    const toast = document.getElementById('cartToast');
+    const toastItemName = document.getElementById('toastItemName');
+
+    let currentCategory = 'all';
+
+    function filterDishes() {
+      const query = (searchInput.value || '').toLowerCase().trim();
+      const spiceVal = spiceFilter.value;
+      const dietVal = dietFilter.value;
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const title = card.querySelector('h3') ? card.querySelector('h3').textContent.toLowerCase() : '';
+        const desc = card.querySelector('p') ? card.querySelector('p').textContent.toLowerCase() : '';
+        const cat = card.getAttribute('data-cat') || '';
+        const spice = card.getAttribute('data-spice') || '';
+        const diet = card.getAttribute('data-diet') || '';
+
+        const matchesQuery = !query || title.includes(query) || desc.includes(query);
+        const matchesCategory = currentCategory === 'all' || cat === currentCategory;
+        const matchesSpice = spiceVal === 'all' || spice === spiceVal;
+        const matchesDiet = dietVal === 'all' || diet === dietVal;
+
+        if (matchesQuery && matchesCategory && matchesSpice && matchesDiet) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      if (countLabel) {
+        countLabel.textContent = `Menampilkan ${visibleCount} Racikan Istimewa`;
+      }
+    }
+
+    // Category click handler
+    categoryButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        categoryButtons.forEach(b => {
+          b.classList.remove('active', 'bg-inverse-surface', 'text-inverse-on-surface');
+          if (b.getAttribute('data-category') === 'bancakan') {
+            b.className = 'category-btn px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim';
+          } else if (b.getAttribute('data-category') === 'herbal') {
+            b.className = 'category-btn px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-tertiary-fixed text-on-tertiary-fixed hover:bg-tertiary-fixed-dim';
+          } else {
+            b.className = 'category-btn px-4 py-2 rounded-xl font-label-md text-label-md whitespace-nowrap transition-all bg-surface-container text-on-surface hover:bg-surface-container-high';
+          }
+        });
+
+        btn.classList.add('active', 'bg-inverse-surface', 'text-inverse-on-surface');
+        currentCategory = btn.getAttribute('data-category');
+        filterDishes();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', filterDishes);
+    }
+    if (spiceFilter) {
+      spiceFilter.addEventListener('change', filterDishes);
+    }
+    if (dietFilter) {
+      dietFilter.addEventListener('change', filterDishes);
+    }
+
+    // Add to cart click interactions & toast trigger
+    let toastTimeout;
+    const addBtns = document.querySelectorAll('.add-to-cart-btn');
+    addBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const itemName = btn.getAttribute('data-name') || 'Hidangan Istimewa';
+        
+        if (toast && toastItemName) {
+          toastItemName.textContent = `${itemName} ditambahkan`;
+          toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+          toast.classList.add('translate-y-0', 'opacity-100');
+
+          clearTimeout(toastTimeout);
+          toastTimeout = setTimeout(() => {
+            toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+            toast.classList.remove('translate-y-0', 'opacity-100');
+          }, 3200);
+        }
+      });
+    });
+
+    // Keyboard shortcut for desktop search focus
+    window.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+        e.preventDefault();
+        if (searchInput) searchInput.focus();
+      }
+    });
+  })();
+</script></main><footer class="w-full bg-surface-container-low mt-space-xl pt-space-xl pb-space-lg text-on-surface"><div class="max-w-7xl mx-auto px-margin md:px-margin-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-lg pb-space-xl"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[20px]">restaurant_menu</span></div><span class="font-headline-sm text-headline-sm text-primary">Rasa Nusantara</span></div><p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Merayakan keanggunan cita rasa kepulauan melalui harmoni rempah pusaka, teknik sangrai turun-temurun, dan kehangatan tata saji warisan nusantara.</p><div class="flex items-center gap-space-sm pt-space-xs"><div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm"><span class="material-symbols-outlined text-[14px]">verified</span>Sertifikasi Halal 100% ID3111000189201</div></div><div class="flex items-center gap-space-md pt-space-sm text-on-surface-variant"><a class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center hover:bg-surface-container-high hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">share</span></a><a class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center hover:bg-surface-container-high hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">photo_camera</span></a><a class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center hover:bg-surface-container-high hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">play_circle</span></a></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface">Cabang Pusaka</h3><ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><li class="flex flex-col"><span class="font-title-md text-on-surface text-sm">Senopati</span><span>Jl. Senopati No. 42, Kebayoran Baru, Jakarta Selatan</span></li><li class="flex flex-col pt-space-xs"><span class="font-title-md text-on-surface text-sm">Menteng</span><span>Jl. Teuku Umar No. 18, Menteng, Jakarta Pusat</span></li><li class="flex flex-col pt-space-xs"><span class="font-title-md text-on-surface text-sm">Ubud</span><span>Jl. Raya Sanggingan, Kedewatan, Ubud, Bali</span></li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface">Jam Layanan &amp; Jamuan</h3><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><div class="flex justify-between py-1"><span class="font-label-md text-label-md text-on-surface">Senin - Kamis</span><span>11:00 - 22:00 WIB</span></div><div class="flex justify-between py-1"><span class="font-label-md text-label-md text-on-surface">Jumat - Minggu</span><span>10:30 - 23:00 WIB</span></div><div class="flex justify-between py-1"><span class="font-label-md text-label-md text-on-surface">Layanan Saung Privat</span><span>Wajib Reservasi H-1</span></div></div><div class="pt-space-sm"><h4 class="font-title-md text-title-md text-on-surface mb-1">Resep Pusaka</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Menghidangkan kembali kekayaan rempah 12 kepulauan yang diracik secara teliti.</p></div></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><h3 class="font-title-md text-title-md text-on-surface">Warta Rempah &amp; Jamuan</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Dapatkan undangan jamuan musiman, kisah juru masak, dan promo penikmat rempah terkurasi.</p><form class="flex flex-col gap-space-xs pt-space-xs"><div class="relative"><input class="w-full px-space-md py-space-sm rounded-xl bg-surface-container text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest placeholder:text-outline transition-colors" placeholder="Masukkan alamat surel Anda" type="email"/><button class="absolute right-1.5 top-1.5 bottom-1.5 px-space-md rounded-lg bg-primary text-on-primary font-label-sm text-label-sm hover:bg-primary-container hover:text-on-primary-container transition-colors" type="button">Daftar</button></div><span class="font-label-sm text-label-sm text-on-surface-variant">Privasi Anda terjamin. Kami hanya menyapa saat jamuan istimewa tiba.</span></form></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><p>© 2024 Rasa Nusantara. Seluruh Hak Cipta Dilindungi Undang-Undang.</p><div class="flex items-center gap-space-lg"><a class="hover:text-on-surface transition-colors" data-path="kontak-lokasi" href="#">Syarat Reservasi</a><a class="hover:text-on-surface transition-colors" data-path="kontak-lokasi" href="#">Kebijakan Privasi</a><a class="hover:text-on-surface transition-colors" data-path="kontak-lokasi" href="#">Tata Etika Saung</a></div></div></div></footer></body></html>
